@@ -1,0 +1,1 @@
+DRUG_LIST = ["paracetamol","ibuprofen","amoxicillin","metformin"]
